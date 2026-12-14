@@ -67,10 +67,9 @@ For all numbers $a, b, c \in \mathbb{R}$:
 - **Division:** For $b \neq 0$, $a \div b = \frac{a}{b} \stackrel{\text{def}}{=} a \cdot b^{-1}$.
 
 ### 3. Factors, Multiples, and Divisibility (in $\mathbb{Z}$)
-Let $d, n \in \mathbb{Z}$ with $d \neq 0$.
-- We say **$d$ divides $n$** (written $d \mid n$) if there exists an integer $k \in \mathbb{Z}$ such that:
+Let $d, n \in \mathbb{Z}$ with $d \neq 0$. We say **$d$ divides $n$** (written $d \mid n$) if there exists an integer $k \in \mathbb{Z}$ such that:
 
-    $$n = d \cdot k$$
+$$n = d \cdot k$$
 
 - In this case, $d$ is called a **factor** (or **divisor**) of $n$, and $n$ is called a **multiple** of $d$.
 - If no such integer $k$ exists, we write $d \nmid n$.
