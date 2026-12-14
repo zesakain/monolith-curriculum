@@ -63,8 +63,22 @@ nav:
           - Overview: mathematics/foundations/index.md
           - "A.01 Numbers & Mathematical Language": mathematics/foundations/01-mathematical-language-and-numbers.md
           - "A.02 Operations, Properties & Divisibility": mathematics/foundations/02-arithmetic-operations-and-properties.md
+          - "A.03 Fractions, Decimals, Ratios & Percentages": mathematics/foundations/03-fractions-decimals-ratios-percentages.md
+          - "A.04 Primes, GCD & LCM": mathematics/foundations/04-primes-gcd-lcm.md
+          - "A.05 Exponents, Roots & Radicals": mathematics/foundations/05-exponents-roots-and-radicals.md
+          - "A.06 Measurement, Units & Geometry": mathematics/foundations/06-measurement-units-and-problem-solving.md
+      - "Division B: Elementary Algebra":
+          - Overview: mathematics/algebra/index.md
+          - "B.01 Variables, Linear Equations & Inequalities": mathematics/algebra/01-variables-expressions-and-linear-equations.md
+          - "B.02 Systems of Linear Equations": mathematics/algebra/02-systems-of-linear-equations.md
+          - "B.03 Polynomials, Factoring & Rationals": mathematics/algebra/03-polynomials-and-factoring.md
+          - "B.04 Quadratics & Radical Equations": mathematics/algebra/04-quadratics-and-radicals.md
+          - "B.05 Functions, Exponentials & Logarithms": mathematics/algebra/05-exponentials-logarithms-and-functions.md
+      - Projects:
+          - "Project 01: Exact Rational Arithmetic": mathematics/projects/01-rational-arithmetic.md
       - Assessments:
-          - "Division A Diagnostic (Ch. 1-2)": mathematics/assessments/foundations-diagnostic.md
+          - "Division A Mastery (A.01-A.06)": mathematics/assessments/foundations-diagnostic.md
+          - "Division B Mastery (B.01-B.05)": mathematics/assessments/algebra-mastery.md
   - Curriculum Audit:
       - Audit Overview: audit/index.md
       - 1. Unjustified Topics: audit/unjustified-topics.md

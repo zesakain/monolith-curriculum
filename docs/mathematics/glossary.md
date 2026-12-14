@@ -27,3 +27,18 @@ This glossary grows incrementally as new divisions and chapters are authored. Ev
 | $a^{-1}$ or $\frac{1}{a}$ | Multiplicative inverse | For $a \neq 0$, the unique number such that $a \cdot a^{-1} = 1$. | [A.02](foundations/02-arithmetic-operations-and-properties.md) |
 | $d \mid n$ | Divides | For $d, n \in \mathbb{Z}$ with $d \neq 0$, there exists $k \in \mathbb{Z}$ such that $n = d \cdot k$. | [A.02](foundations/02-arithmetic-operations-and-properties.md) |
 | $d \nmid n$ | Does not divide | No integer $k$ exists such that $n = d \cdot k$. | [A.02](foundations/02-arithmetic-operations-and-properties.md) |
+| $\gcd(a, b)$ | Greatest common divisor | Largest positive integer $d$ dividing both $a$ and $b$. | [A.04](foundations/04-primes-gcd-lcm.md) |
+| $\operatorname{lcm}(a, b)$ | Least common multiple | Smallest positive integer $m$ divisible by both $a$ and $b$. | [A.04](foundations/04-primes-gcd-lcm.md) |
+| $\sqrt[n]{a}$ | Principal $n$-th root | Unique non-negative $r$ with $r^n = a$ (for $a \ge 0$). | [A.05](foundations/05-exponents-roots-and-radicals.md) |
+
+---
+
+## Division B: Elementary Algebra
+
+| Symbol | Name | Meaning | Introduced In |
+|---|---|---|---|
+| $\Delta$ | Discriminant | For $ax^2 + bx + c = 0$, $\Delta = b^2 - 4ac$ (determines root count). | [B.04](algebra/04-quadratics-and-radicals.md) |
+| $f \colon A \to B$ | Function | Rule assigning to each $x \in A$ a unique $f(x) \in B$. | [B.05](algebra/05-exponentials-logarithms-and-functions.md) |
+| $f \circ g$ | Function composition | $(f \circ g)(x) = f(g(x))$. | [B.05](algebra/05-exponentials-logarithms-and-functions.md) |
+| $f^{-1}$ | Inverse function | Reverses $f$: $f^{-1}(f(x)) = x$. | [B.05](algebra/05-exponentials-logarithms-and-functions.md) |
+| $\log_b y$ | Logarithm (base $b$) | Unique $x$ such that $b^x = y$ ($b > 0, b \neq 1, y > 0$). | [B.05](algebra/05-exponentials-logarithms-and-functions.md) |
