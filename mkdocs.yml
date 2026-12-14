@@ -1,0 +1,71 @@
+site_name: Monolith Curriculum — Audit & Revised Architecture
+site_description: Technical audit, university benchmark comparison, and revised curriculum from Mathematical Foundations to Computer Graphics, Vulkan, and Mesa Driver Engineering.
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: slate
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: slate
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Mathematics (Mission 01):
+      - Overview & Progress Tracker: mathematics/index.md
+      - Verified Bibliography: mathematics/bibliography.md
+      - Mathematics Roadmap: mathematics/roadmap.md
+      - Prerequisite Graph: mathematics/prerequisite-graph.md
+  - Curriculum Audit:
+      - Audit Overview: audit/index.md
+      - 1. Unjustified Topics: audit/unjustified-topics.md
+      - 2. Missing Prerequisites: audit/missing-prerequisites.md
+      - 3. Premature Subjects: audit/premature-subjects.md
+      - 4. Overlooked References: audit/overlooked-references.md
+      - 5. Redundancy & Bloat: audit/redundancy-analysis.md
+      - 6. Missing Practical Implementation: audit/practical-gaps.md
+      - 7. Insufficient Theoretical Rigor: audit/rigor-gaps.md
+      - 8. Technical Assumptions Verified: audit/technical-assumptions.md
+  - University Benchmarks:
+      - Math, CE & Graphics Comparison: benchmarks/university-comparison.md
+  - Revised Curriculum:
+      - Architecture & Dependency DAG: curriculum/architecture.md
+      - "Phase 0: Mathematical Foundations": curriculum/phase-0-foundations.md
+      - "Phase 1: Analysis, Geometry & Numerics": curriculum/phase-1-advanced-math.md
+      - "Phase 2: Systems, Algorithms & Compilers": curriculum/phase-2-systems-algorithms.md
+      - "Phase 3: Graphics Theory & Rendering": curriculum/phase-3-graphics-theory.md
+      - "Phase 4: GPU Architecture & Vulkan": curriculum/phase-4-gpu-vulkan.md
+      - "Phase 5: Mesa, NIR & DRM Drivers": curriculum/phase-5-mesa-drivers.md
+      - Revised Master Registry: curriculum/master-registry-revised.md
