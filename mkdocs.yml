@@ -1,4 +1,5 @@
 site_name: Monolith Curriculum — Audit & Revised Architecture
+site_url: https://zesakain.github.io/monolith-curriculum/
 site_description: Technical audit, university benchmark comparison, and revised curriculum from Mathematical Foundations to Computer Graphics, Vulkan, and Mesa Driver Engineering.
 docs_dir: docs
 site_dir: site
