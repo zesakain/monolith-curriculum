@@ -1,11 +1,13 @@
-# 7. Areas Where Theoretical Rigor Is Insufficient
+﻿# 7. Areas Where Theoretical Rigor Is Insufficient
 
 While the original curriculum over-indexes on introductory textbooks, it paradoxically **lacks rigor** in the exact mathematical and systems theories that govern modern rendering, shader compilers, and GPU synchronization.
 
 ## 7.1 Light Transport as Functional Analysis & Measure Theory
 - **Current state:** Calculus (Riemann) + undergraduate probability.
 - **What is missing:** Kajiya's Rendering Equation is a **Fredholm integral equation of the second kind** on the space of radiance functions over surfaces/directions:
+
   $$L_o(x, \omega_o) = L_e(x, \omega_o) + \int_{\Omega} f_r(x, \omega_i, \omega_o) L_i(x, \omega_i) |\cos\theta_i| \, d\sigma(\omega_i)$$
+
 - **Why rigor matters:** Understanding Neumann series convergence (why path tracing converges when albedo $< 1$), Dirac delta distributions (perfect specular/mirror BRDFs in measure-theoretic integrals), and Radon-Nikodym derivatives for path-space Jacobian transforms (Veach's path integral) requires **Real Analysis + Measure-Theoretic Probability**.
 
 ## 7.2 Shader Compiler Theory: SSA, Uniformity & Divergence

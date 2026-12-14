@@ -1,4 +1,4 @@
-# Chapter A.02: Arithmetic Operations, Structural Properties & Divisibility
+﻿# Chapter A.02: Arithmetic Operations, Structural Properties & Divisibility
 
 **Primary References:** Serge Lang, *Basic Mathematics*, Ch. 1 & Ch. 3; Harold R. Jacobs, *Elementary Algebra*, Ch. 1 & Ch. 3.  
 **Prerequisites:** [Chapter A.01: Mathematical Language, Number Systems & the Number Line](01-mathematical-language-and-numbers.md).
@@ -39,18 +39,27 @@ For all numbers $a, b, c \in \mathbb{R}$:
 
 1. **Closure:** $a + b \in \mathbb{R}$ and $a \cdot b \in \mathbb{R}$.
 2. **Commutativity:**
+
    $$a + b = b + a \qquad \text{and} \qquad a \cdot b = b \cdot a$$
+
 3. **Associativity:**
+
    $$(a + b) + c = a + (b + c) \qquad \text{and} \qquad (a \cdot b) \cdot c = a \cdot (b \cdot c)$$
+
 4. **Identities:**
    - **Additive identity ($0$):** $a + 0 = 0 + a = a$.
    - **Multiplicative identity ($1$):** $a \cdot 1 = 1 \cdot a = a$, with $1 \neq 0$.
 5. **Inverses:**
    - **Additive inverse ($-a$):** For every $a \in \mathbb{R}$, there exists a unique number $-a$ such that:
+
      $$a + (-a) = 0$$
+
    - **Multiplicative inverse ($a^{-1}$ or $\frac{1}{a}$):** For every $a \in \mathbb{R}$ with $a \neq 0$, there exists a unique number $a^{-1}$ such that:
+
      $$a \cdot a^{-1} = 1$$
+
 6. **Distributivity (connecting $+$ and $\cdot$):**
+
    $$a \cdot (b + c) = a \cdot b + a \cdot c \qquad \text{and} \qquad (b + c) \cdot a = b \cdot a + c \cdot a$$
 
 ### 2. Subtraction and Division
@@ -60,7 +69,9 @@ For all numbers $a, b, c \in \mathbb{R}$:
 ### 3. Factors, Multiples, and Divisibility (in $\mathbb{Z}$)
 Let $d, n \in \mathbb{Z}$ with $d \neq 0$.
 - We say **$d$ divides $n$** (written $d \mid n$) if there exists an integer $k \in \mathbb{Z}$ such that:
+
   $$n = d \cdot k$$
+
 - In this case, $d$ is called a **factor** (or **divisor**) of $n$, and $n$ is called a **multiple** of $d$.
 - If no such integer $k$ exists, we write $d \nmid n$.
 - An integer $n \in \mathbb{Z}$ is **even** if $2 \mid n$ (so $n = 2k$ for some $k \in \mathbb{Z}$), and **odd** if $n = 2k + 1$ for some $k \in \mathbb{Z}$.
@@ -71,15 +82,19 @@ Let $d, n \in \mathbb{Z}$ with $d \neq 0$.
 
 ### 1. Uniqueness of the Additive Inverse
 Why do we say *the* additive inverse $-a$? Suppose a number $a$ had two additive inverses, $x$ and $y$, so $a + x = 0$ and $a + y = 0$. Then:
+
 $$x = x + 0 = x + (a + y) = (x + a) + y = (a + x) + y = 0 + y = y$$
+
 Every step used only the identity, associativity, and commutativity axioms. Thus $x = y$: the additive inverse of $a$ is **unique**.
 
 ### 2. Why Division by Zero Is Undefined
 Suppose we tried to define $1 \div 0 = q$ for some real number $q$. By the definition of division (inverse of multiplication), $q$ would have to satisfy:
+
 $$0 \cdot q = 1$$
+
 However, as we prove in **Theorem 1** below, $0 \cdot q = 0$ for *every* real number $q$. That would force $0 = 1$, contradicting the axiom $1 \neq 0$. Therefore, $a \div 0$ cannot exist in any number system satisfying the arithmetic axioms.
 
-What about $0 \div 0$? Any number $q$ satisfies $0 \cdot q = 0$, so $0 \div 0$ would not have a unique value—it is **indeterminate**, hence also undefined as an arithmetic operation.
+What about $0 \div 0$? Any number $q$ satisfies $0 \cdot q = 0$, so $0 \div 0$ would not have a unique valueâ€”it is **indeterminate**, hence also undefined as an arithmetic operation.
 
 ---
 
@@ -88,12 +103,19 @@ What about $0 \div 0$? Any number $q$ satisfies $0 \cdot q = 0$, so $0 \div 0$ w
 ### Theorem 1 (Multiplication by Zero): For every $a \in \mathbb{R}$, $a \cdot 0 = 0$.
 - **Proof:**
   Since $0$ is the additive identity, $0 + 0 = 0$. Multiply both sides by $a$:
+
   $$a \cdot (0 + 0) = a \cdot 0$$
+
   By the distributive law on the left:
+
   $$a \cdot 0 + a \cdot 0 = a \cdot 0$$
+
   Add the additive inverse $-(a \cdot 0)$ to both sides:
+
   $$(a \cdot 0 + a \cdot 0) + (-(a \cdot 0)) = a \cdot 0 + (-(a \cdot 0))$$
+
   By associativity on the left and the inverse axiom on both sides:
+
   $$a \cdot 0 + 0 = 0 \implies a \cdot 0 = 0. \quad \blacksquare$$
 
 ### Theorem 2 (Sign Rules): For all $a, b \in \mathbb{R}$:
@@ -103,22 +125,28 @@ What about $0 \div 0$? Any number $q$ satisfies $0 \cdot q = 0$, so $0 \div 0$ w
 
 - **Proof of (1):**
   We show that $(-1) \cdot a$ acts as the additive inverse of $a$:
+
   $$a + (-1) \cdot a = 1 \cdot a + (-1) \cdot a = (1 + (-1)) \cdot a = 0 \cdot a = 0$$
+
   (using $1 \cdot a = a$, distributivity, additive inverse, and Theorem 1). Since the additive inverse of $a$ is unique, $(-1) \cdot a = -a$. $\blacksquare$
 
 - **Proof of (2):**
   Using (1) and associativity:
+
   $$(-a) \cdot b = ((-1) \cdot a) \cdot b = (-1) \cdot (a \cdot b) = -(a \cdot b). \quad \blacksquare$$
 
 - **Proof of (3):**
   First note that $-(-x) = x$ because $x + (-x) = 0$ shows $x$ is the unique additive inverse of $-x$. Now apply (2) twice:
+
   $$(-a) \cdot (-b) = -(a \cdot (-b)) = -(-(a \cdot b)) = a \cdot b. \quad \blacksquare$$
 
 ### Theorem 3 (Linearity of Divisibility)
 Let $d, a, b \in \mathbb{Z}$ with $d \neq 0$. If $d \mid a$ and $d \mid b$, then $d \mid (a + b)$ and $d \mid (a - b)$.
 - **Proof:**
   Since $d \mid a$ and $d \mid b$, there exist integers $k, m \in \mathbb{Z}$ such that $a = d \cdot k$ and $b = d \cdot m$. Then:
+
   $$a + b = d \cdot k + d \cdot m = d \cdot (k + m)$$
+
   Since $k, m \in \mathbb{Z}$, closure of $\mathbb{Z}$ under addition guarantees $k + m \in \mathbb{Z}$. Thus $d \mid (a + b)$.
   Similarly, $a - b = d \cdot (k - m)$, and $k - m \in \mathbb{Z}$, so $d \mid (a - b)$. $\blacksquare$
 
@@ -158,7 +186,9 @@ If $n$ is an odd integer, is $n^2 + 3n$ even or odd?
 
 **Solution:**
 Write $n = 2k + 1$ for some $k \in \mathbb{Z}$. Then:
+
 $$n^2 + 3n = (2k + 1)^2 + 3(2k + 1) = (4k^2 + 4k + 1) + (6k + 3) = 4k^2 + 10k + 4 = 2(2k^2 + 5k + 2)$$
+
 Since $2k^2 + 5k + 2 \in \mathbb{Z}$, $n^2 + 3n$ is **always even** for any odd integer $n$.
 
 ---

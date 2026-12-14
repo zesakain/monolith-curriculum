@@ -1,7 +1,7 @@
-# Chapter A.01: Mathematical Language, Number Systems & the Number Line
+﻿# Chapter A.01: Mathematical Language, Number Systems & the Number Line
 
-**Primary References:** Serge Lang, *Basic Mathematics*, Ch. 1 & Interlude; Courant & Robbins, *What Is Mathematics?*, Ch. I–II.  
-**Estimated Study Time:** 3–4 hours (including all proofs and exercises).
+**Primary References:** Serge Lang, *Basic Mathematics*, Ch. 1 & Interlude; Courant & Robbins, *What Is Mathematics?*, Ch. Iâ€“II.  
+**Estimated Study Time:** 3â€“4 hours (including all proofs and exercises).
 
 ---
 
@@ -14,7 +14,7 @@ Suppose you want to solve three concrete problems:
 
 If your only tool is counting ($1, 2, 3, \dots$), Problem 1 is easy, Problem 2 has **no answer** (you cannot count "less than nothing"), and Problem 3 has **no answer** (you cannot split 3 loaves into whole-number pieces for 4 people).
 
-Each number system in mathematics was invented because an earlier system was **closed under some operations but broken under others**. At the same time, to talk about numbers precisely without ambiguity, we need a compact, unambiguous **mathematical language**—symbols for membership, collections, and order.
+Each number system in mathematics was invented because an earlier system was **closed under some operations but broken under others**. At the same time, to talk about numbers precisely without ambiguity, we need a compact, unambiguous **mathematical language**â€”symbols for membership, collections, and order.
 
 ---
 
@@ -29,11 +29,11 @@ Each number system in mathematics was invented because an earlier system was **c
 
 Before writing formal symbols, think of numbers as answering progressively richer questions:
 
-1. **Counting ($\mathbb{N}$):** *"How many?"* — $1, 2, 3, 4, \dots$
-2. **Adding Nothing ($\mathbb{W}$):** *"What if the box is empty?"* — Include $0$: $0, 1, 2, 3, \dots$
-3. **Direction & Debt ($\mathbb{Z}$):** *"What if we owe 5 units or move 5 steps backward?"* — Include negative whole numbers: $\dots, -3, -2, -1, 0, 1, 2, 3, \dots$
-4. **Sharing & Ratios ($\mathbb{Q}$):** *"What if we cut 3 units into 4 equal parts?"* — Include fractions (ratios of integers): $\frac{3}{4}, -\frac{7}{2}, \frac{5}{1}$.
-5. **Continuous Measurement ($\mathbb{R}$):** *"What is the exact length of the diagonal of a $1 \times 1$ square?"* — By the Pythagorean relation, its square is $2$. As we will prove later, **no fraction** equals $\sqrt{2}$. To fill every point on a continuous line without gaps, we need the **real numbers**.
+1. **Counting ($\mathbb{N}$):** *"How many?"* â€” $1, 2, 3, 4, \dots$
+2. **Adding Nothing ($\mathbb{W}$):** *"What if the box is empty?"* â€” Include $0$: $0, 1, 2, 3, \dots$
+3. **Direction & Debt ($\mathbb{Z}$):** *"What if we owe 5 units or move 5 steps backward?"* â€” Include negative whole numbers: $\dots, -3, -2, -1, 0, 1, 2, 3, \dots$
+4. **Sharing & Ratios ($\mathbb{Q}$):** *"What if we cut 3 units into 4 equal parts?"* â€” Include fractions (ratios of integers): $\frac{3}{4}, -\frac{7}{2}, \frac{5}{1}$.
+5. **Continuous Measurement ($\mathbb{R}$):** *"What is the exact length of the diagonal of a $1 \times 1$ square?"* â€” By the Pythagorean relation, its square is $2$. As we will prove later, **no fraction** equals $\sqrt{2}$. To fill every point on a continuous line without gaps, we need the **real numbers**.
 
 To organize these collections, mathematicians use **sets** (well-defined collections of objects) and visualize numbers geometrically on a **number line**.
 
@@ -50,14 +50,22 @@ To organize these collections, mathematicians use **sets** (well-defined collect
 
 ### 2. The Five Fundamental Number Systems
 1. **Natural Numbers ($\mathbb{N}$):**
+
    $$\mathbb{N} = \{1, 2, 3, 4, \dots\}$$
+
    *(Note: Some computer science texts include $0$ in $\mathbb{N}$. In this curriculum, we keep $0$ separate in $\mathbb{W}$ to avoid ambiguity.)*
 2. **Whole Numbers ($\mathbb{W}$):**
+
    $$\mathbb{W} = \{0, 1, 2, 3, \dots\}$$
+
 3. **Integers ($\mathbb{Z}$):** *(from German *Zahlen*, "numbers")*
+
    $$\mathbb{Z} = \{\dots, -3, -2, -1, 0, 1, 2, 3, \dots\}$$
+
 4. **Rational Numbers ($\mathbb{Q}$):** *(from "quotient")*
+
    $$\mathbb{Q} = \left\{ \frac{p}{q} \;\middle|\; p \in \mathbb{Z},\; q \in \mathbb{Z},\; q \neq 0 \right\}$$
+
    Read aloud: *"the set of all fractions $\frac{p}{q}$ such that $p$ and $q$ are integers, and $q$ is not equal to zero."*
    *(The vertical bar $\mid$ means "such that".)*
 5. **Real Numbers ($\mathbb{R}$):**
@@ -71,7 +79,9 @@ To organize these collections, mathematicians use **sets** (well-defined collect
   - $a \le b$ means $a < b$ **or** $a = b$.
   - $a \ge b$ means $a > b$ **or** $a = b$.
 - **Absolute Value ($\lvert x \rvert$):** The distance between $x$ and $0$ on the number line:
+
   $$\lvert x \rvert = \begin{cases} x & \text{if } x \ge 0, \\ -x & \text{if } x < 0. \end{cases}$$
+
   Notice that if $x = -4$, then $-x = -(-4) = 4$, which is positive. Distance is never negative: $\lvert x \rvert \ge 0$ for all $x \in \mathbb{R}$.
 
 ---
@@ -80,9 +90,13 @@ To organize these collections, mathematicians use **sets** (well-defined collect
 
 ### 1. Why the Number Systems Form a Nested Chain
 Every natural number is a whole number ($3 \in \mathbb{N}$ and $3 \in \mathbb{W}$). Every whole number is an integer. Every integer $n$ can be written as a fraction with denominator $1$:
+
 $$n = \frac{n}{1}$$
+
 Since $n \in \mathbb{Z}$ and $1 \in \mathbb{Z}$ with $1 \neq 0$, we have $n \in \mathbb{Q}$. Every rational number corresponds to a point on the number line, so it is in $\mathbb{R}$. Therefore, we have the strict nested chain:
+
 $$\mathbb{N} \subseteq \mathbb{W} \subseteq \mathbb{Z} \subseteq \mathbb{Q} \subseteq \mathbb{R}$$
+
 In fact, each containment is **strict** (there exist elements in each larger set that are not in the smaller set):
 - $0 \in \mathbb{W}$, but $0 \notin \mathbb{N}$.
 - $-2 \in \mathbb{Z}$, but $-2 \notin \mathbb{W}$.
@@ -92,7 +106,9 @@ In fact, each containment is **strict** (there exist elements in each larger set
 ### 2. Equality of Fractions
 When are two rational expressions $\frac{a}{b}$ and $\frac{c}{d}$ (with $b \neq 0, d \neq 0$) equal?
 Intuitively, $\frac{1}{2}$ and $\frac{2}{4}$ represent the exact same point on the number line. Multiplying numerator and denominator by the same nonzero integer $k$ does not change the ratio:
+
 $$\frac{a}{b} = \frac{a \cdot k}{b \cdot k} \quad (k \neq 0)$$
+
 More generally, $\frac{a}{b} = \frac{c}{d}$ if and only if $a \cdot d = b \cdot c$ (obtained by writing both over the common denominator $b \cdot d$: $\frac{ad}{bd} = \frac{bc}{bd}$).
 
 ### 3. Trichotomy of Order
@@ -113,7 +129,9 @@ This is called the **Trichotomy Law**. Geometrically, two points on a line eithe
 - **Proof:**
   Let $a, b \in \mathbb{Q}$ with $a < b$. Write $a = \frac{p}{q}$ and $b = \frac{r}{s}$ where $p, q, r, s \in \mathbb{Z}$ and $q > 0, s > 0$.
   Consider their **midpoint** (average):
+
   $$m = \frac{a + b}{2} = \frac{\frac{p}{q} + \frac{r}{s}}{2} = \frac{ps + rq}{2qs}$$
+
   1. **Is $m$ rational?** Since $p, q, r, s \in \mathbb{Z}$, both the numerator $ps + rq$ and denominator $2qs$ are integers. Because $q > 0$ and $s > 0$, we have $2qs > 0$, so $2qs \neq 0$. Thus $m \in \mathbb{Q}$.
   2. **Is $a < m < b$?** Since $a < b$, adding $a$ to both sides gives $2a < a + b$, so $a < \frac{a+b}{2} = m$. Similarly, adding $b$ to both sides of $a < b$ gives $a + b < 2b$, so $m = \frac{a+b}{2} < b$.
   Therefore, $m \in \mathbb{Q}$ and $a < m < b$. $\blacksquare$
@@ -145,9 +163,12 @@ Arrange in increasing order (from least to greatest): $-\frac{3}{4},\; -\frac{5}
 
 **Solution:**
 Convert all fractions to a common positive denominator ($12$):
+
 $$-\frac{3}{4} = -\frac{9}{12}, \qquad -\frac{5}{6} = -\frac{10}{12}, \qquad -\frac{1}{2} = -\frac{6}{12}$$
+
 On the number line, $-10$ lies to the left of $-9$, which lies to the left of $-6$, which lies to the left of $0$.
 Therefore:
+
 $$-\frac{5}{6} < -\frac{3}{4} < -\frac{1}{2} < 0$$
 
 ### Example 3 (Conceptual): True or False?
@@ -162,11 +183,17 @@ Find three distinct rational numbers strictly between $\frac{2}{5}$ and $\frac{3
 
 **Solution:**
 First, write both with a common denominator:
+
 $$\frac{2}{5} = \frac{14}{35}, \qquad \frac{3}{7} = \frac{15}{35}$$
+
 There is no integer between $14$ and $15$, so scale numerator and denominator by $4$:
+
 $$\frac{14}{35} = \frac{56}{140}, \qquad \frac{15}{35} = \frac{60}{140}$$
+
 Now we can immediately pick three rational numbers in between:
+
 $$\frac{57}{140},\quad \frac{58}{140} = \frac{29}{70},\quad \frac{59}{140}$$
+
 All three satisfy $\frac{2}{5} < \frac{57}{140} < \frac{29}{70} < \frac{59}{140} < \frac{3}{7}$.
 
 ### Example 5 (Application): Temperature & Elevation Differences
@@ -174,6 +201,7 @@ A submarine is at an elevation of $-145\text{ m}$ (145 meters below sea level) a
 
 **Solution:**
 Using the number-line distance formula:
+
 $$\lvert -38 - (-145) \rvert = \lvert -38 + 145 \rvert = \lvert 107 \rvert = 107\text{ m}.$$
 
 ---

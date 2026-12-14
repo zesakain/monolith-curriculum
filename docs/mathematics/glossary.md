@@ -15,7 +15,7 @@ This glossary grows incrementally as new divisions and chapters are authored. Ev
 | $\mathbb{N}$ | Natural numbers | $\{1, 2, 3, 4, \dots\}$ (counting numbers). | [A.01](foundations/01-mathematical-language-and-numbers.md) |
 | $\mathbb{W}$ | Whole numbers | $\{0, 1, 2, 3, \dots\} = \mathbb{N} \cup \{0\}$. | [A.01](foundations/01-mathematical-language-and-numbers.md) |
 | $\mathbb{Z}$ | Integers | $\{\dots, -2, -1, 0, 1, 2, \dots\}$. | [A.01](foundations/01-mathematical-language-and-numbers.md) |
-| $\mathbb{Q}$ | Rational numbers | $\left\{\frac{p}{q} \;\middle|\; p, q \in \mathbb{Z},\; q \neq 0\right\}$. | [A.01](foundations/01-mathematical-language-and-numbers.md) |
+| $\mathbb{Q}$ | Rational numbers | $\left\{\frac{p}{q} \;\middle\vert\; p, q \in \mathbb{Z},\; q \neq 0\right\}$. | [A.01](foundations/01-mathematical-language-and-numbers.md) |
 | $\mathbb{R}$ | Real numbers | All numbers representable as points on the continuous number line (rationals and irrationals). | [A.01](foundations/01-mathematical-language-and-numbers.md) |
 
 ### Order, Operations & Divisibility
