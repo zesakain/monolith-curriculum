@@ -44,11 +44,21 @@ markdown_extensions:
 
 nav:
   - Home: index.md
-  - Mathematics (Mission 01):
-      - Overview & Progress Tracker: mathematics/index.md
-      - Verified Bibliography: mathematics/bibliography.md
-      - Mathematics Roadmap: mathematics/roadmap.md
-      - Prerequisite Graph: mathematics/prerequisite-graph.md
+  - Mathematics Division:
+      - Overview & Progress: mathematics/index.md
+      - Learning Path: mathematics/learning-path.md
+      - Prerequisite Map: mathematics/prerequisite-map.md
+      - Glossary & Notation: mathematics/glossary.md
+      - Bibliography:
+          - Overview: mathematics/bibliography/index.md
+          - Verified Textbook Catalog: mathematics/bibliography/textbooks.md
+          - Reference Verification Log: mathematics/bibliography/reference-verification.md
+      - "Division A: Elementary Mathematics":
+          - Overview: mathematics/foundations/index.md
+          - "A.01 Numbers & Mathematical Language": mathematics/foundations/01-mathematical-language-and-numbers.md
+          - "A.02 Operations, Properties & Divisibility": mathematics/foundations/02-arithmetic-operations-and-properties.md
+      - Assessments:
+          - "Division A Diagnostic (Ch. 1-2)": mathematics/assessments/foundations-diagnostic.md
   - Curriculum Audit:
       - Audit Overview: audit/index.md
       - 1. Unjustified Topics: audit/unjustified-topics.md
