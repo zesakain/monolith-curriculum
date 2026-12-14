@@ -51,25 +51,27 @@ To organize these collections, mathematicians use **sets** (well-defined collect
 ### 2. The Five Fundamental Number Systems
 1. **Natural Numbers ($\mathbb{N}$):**
 
-   $$\mathbb{N} = \{1, 2, 3, 4, \dots\}$$
+    $$\mathbb{N} = \{1, 2, 3, 4, \dots\}$$
 
-   *(Note: Some computer science texts include $0$ in $\mathbb{N}$. In this curriculum, we keep $0$ separate in $\mathbb{W}$ to avoid ambiguity.)*
+    *(Note: Some computer science texts include $0$ in $\mathbb{N}$. In this curriculum, we keep $0$ separate in $\mathbb{W}$ to avoid ambiguity.)*
+
 2. **Whole Numbers ($\mathbb{W}$):**
 
-   $$\mathbb{W} = \{0, 1, 2, 3, \dots\}$$
+    $$\mathbb{W} = \{0, 1, 2, 3, \dots\}$$
 
 3. **Integers ($\mathbb{Z}$):** *(from German *Zahlen*, "numbers")*
 
-   $$\mathbb{Z} = \{\dots, -3, -2, -1, 0, 1, 2, 3, \dots\}$$
+    $$\mathbb{Z} = \{\dots, -3, -2, -1, 0, 1, 2, 3, \dots\}$$
 
 4. **Rational Numbers ($\mathbb{Q}$):** *(from "quotient")*
 
-   $$\mathbb{Q} = \left\{ \frac{p}{q} \;\middle|\; p \in \mathbb{Z},\; q \in \mathbb{Z},\; q \neq 0 \right\}$$
+    $$\mathbb{Q} = \left\{ \frac{p}{q} \;\middle|\; p \in \mathbb{Z},\; q \in \mathbb{Z},\; q \neq 0 \right\}$$
 
-   Read aloud: *"the set of all fractions $\frac{p}{q}$ such that $p$ and $q$ are integers, and $q$ is not equal to zero."*
-   *(The vertical bar $\mid$ means "such that".)*
+    Read aloud: *"the set of all fractions $\frac{p}{q}$ such that $p$ and $q$ are integers, and $q$ is not equal to zero."*
+    *(The vertical bar $\mid$ means "such that".)*
+
 5. **Real Numbers ($\mathbb{R}$):**
-   The set of all numbers that correspond to points on a continuous, unbroken number line. Any real number that is **not** rational ($\mathbb{R}$ but not $\mathbb{Q}$) is called an **irrational number** (examples: $\sqrt{2}, \pi$).
+    The set of all numbers that correspond to points on a continuous, unbroken number line. Any real number that is **not** rational ($\mathbb{R}$ but not $\mathbb{Q}$) is called an **irrational number** (examples: $\sqrt{2}, \pi$).
 
 ### 3. The Number Line, Order, and Absolute Value
 - **Number Line:** A straight horizontal line with a chosen **origin** ($0$) and a chosen **unit length** ($1$ placed to the right of $0$). Positive numbers lie to the right of $0$; negative numbers lie to the left of $0$.
@@ -80,9 +82,9 @@ To organize these collections, mathematicians use **sets** (well-defined collect
   - $a \ge b$ means $a > b$ **or** $a = b$.
 - **Absolute Value ($\lvert x \rvert$):** The distance between $x$ and $0$ on the number line:
 
-  $$\lvert x \rvert = \begin{cases} x & \text{if } x \ge 0, \\ -x & \text{if } x < 0. \end{cases}$$
+    $$\lvert x \rvert = \begin{cases} x & \text{if } x \ge 0, \\ -x & \text{if } x < 0. \end{cases}$$
 
-  Notice that if $x = -4$, then $-x = -(-4) = 4$, which is positive. Distance is never negative: $\lvert x \rvert \ge 0$ for all $x \in \mathbb{R}$.
+    Notice that if $x = -4$, then $-x = -(-4) = 4$, which is positive. Distance is never negative: $\lvert x \rvert \ge 0$ for all $x \in \mathbb{R}$.
 
 ---
 
@@ -126,15 +128,15 @@ This is called the **Trichotomy Law**. Geometrically, two points on a line eithe
 ### Theorem 1 (Density of $\mathbb{Q}$): Between any two distinct rational numbers, there is another rational number.
 - **Assumptions:** $a, b \in \mathbb{Q}$ with $a < b$.
 - **Meaning:** Unlike the integers (where there is no integer between $2$ and $3$), the rational numbers have no "next" number. They are packed infinitely tightly everywhere on the number line.
-- **Proof:**
-  Let $a, b \in \mathbb{Q}$ with $a < b$. Write $a = \frac{p}{q}$ and $b = \frac{r}{s}$ where $p, q, r, s \in \mathbb{Z}$ and $q > 0, s > 0$.
-  Consider their **midpoint** (average):
+**Proof:**
+Let $a, b \in \mathbb{Q}$ with $a < b$. Write $a = \frac{p}{q}$ and $b = \frac{r}{s}$ where $p, q, r, s \in \mathbb{Z}$ and $q > 0, s > 0$.
+Consider their **midpoint** (average):
 
-  $$m = \frac{a + b}{2} = \frac{\frac{p}{q} + \frac{r}{s}}{2} = \frac{ps + rq}{2qs}$$
+$$m = \frac{a + b}{2} = \frac{\frac{p}{q} + \frac{r}{s}}{2} = \frac{ps + rq}{2qs}$$
 
-  1. **Is $m$ rational?** Since $p, q, r, s \in \mathbb{Z}$, both the numerator $ps + rq$ and denominator $2qs$ are integers. Because $q > 0$ and $s > 0$, we have $2qs > 0$, so $2qs \neq 0$. Thus $m \in \mathbb{Q}$.
-  2. **Is $a < m < b$?** Since $a < b$, adding $a$ to both sides gives $2a < a + b$, so $a < \frac{a+b}{2} = m$. Similarly, adding $b$ to both sides of $a < b$ gives $a + b < 2b$, so $m = \frac{a+b}{2} < b$.
-  Therefore, $m \in \mathbb{Q}$ and $a < m < b$. $\blacksquare$
+1. **Is $m$ rational?** Since $p, q, r, s \in \mathbb{Z}$, both the numerator $ps + rq$ and denominator $2qs$ are integers. Because $q > 0$ and $s > 0$, we have $2qs > 0$, so $2qs \neq 0$. Thus $m \in \mathbb{Q}$.
+2. **Is $a < m < b$?** Since $a < b$, adding $a$ to both sides gives $2a < a + b$, so $a < \frac{a+b}{2} = m$. Similarly, adding $b$ to both sides of $a < b$ gives $a + b < 2b$, so $m = \frac{a+b}{2} < b$.
+Therefore, $m \in \mathbb{Q}$ and $a < m < b$. $\blacksquare$
 
 ### Theorem 2 (Distance Formula on the Number Line)
 For any two real numbers $a, b \in \mathbb{R}$, the distance between $a$ and $b$ on the number line is $\lvert a - b \rvert$.
